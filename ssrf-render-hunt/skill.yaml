@@ -1,0 +1,5 @@
+name: "ssrf_render_hunt"
+title: "Hunt SSRF in server-side rendering"
+description: "Find SSRF in server-side rendering features like thumbnail generators and previews, using a collaborator, a redirect chain, and image tiling, inside authorized bug bounty programs."
+category: "Work and knowledge"
+include_in_prompt: false

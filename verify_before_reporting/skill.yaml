@@ -1,0 +1,28 @@
+name: verify_before_reporting
+title: Verify Before Reporting, Recommending or Filing
+description: Verify the final artefact, official terms, payout and submitting identity, every claim and the complete filing package against evidence in hand before reporting, recommending or filing.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:44757605-eb4c-4a0e-91a7-919ed662d1d7
+  - message:7c6ee4f6-d278-4eef-9155-7c57d1e6acb2
+  - message:005bd3ab-dce5-4bba-ab31-af595a9ea146
+  - message:e54919e3-436c-4c47-8319-e125976c1f3b
+  - message:c2bd9f56-89c9-4194-9eac-78c694416f68
+  - message:777e6904-0081-4e08-9d20-2fbf96331809
+  - message:a05a80e1-e9fd-4ca2-973e-cf25c69fb2be
+  - message:6ff81ef2-0558-41ef-9414-b6ae2f7aa24f
+  - message:58c2b45b-f07c-4ad2-92ca-d6d7a761220d
+  - assistant-msg-b806a2f2-ef1e-6c10-247b-da6277be798b
+  measurement:
+    proxy_metric_id: verify_before_reporting_rate
+    success_criterion: In the 30 day window, every review or filing package records a whole package credential sweep, paired captures, manifest verification and a submitting identity and filename readback before it leaves the workspace, no package contains a full credential value, no submission needs a post send identity or filename correction, and no candidate is packaged as a paid filing when dated asset level scope, a closed channel, an own program route or a prerequisite exclusion already made it disclosure only.
+    window_days: 30
+  needs_review: false
+  rationale: The inventory holds 10 active managed skills, so consolidation comes before adding another. verify_before_reporting and bounty_submission_delivery_check govern the same pre filing check in two places, opening the final package, matching claims and identity, and reporting only after verification, so this merge preserves every submission rule in the broader verify skill and retires the narrower one in the same batch. The 12 Dec window shows gaps neither document covers. A FusionAuth review package contained a full API key plus session and token values that external reviewers caught (message:44757605-eb4c-4a0e-91a7-919ed662d1d7, message:7c6ee4f6-d278-4eef-9155-7c57d1e6acb2), and its sanitized successor mangled transcript structure (message:005bd3ab-dce5-4bba-ab31-af595a9ea146). The eventual submission then used the wrong account email and a filename still containing review despite a standing double check rule (message:e54919e3-436c-4c47-8319-e125976c1f3b, message:c2bd9f56-89c9-4194-9eac-78c694416f68, message:777e6904-0081-4e08-9d20-2fbf96331809). Eligibility was also settled too late three times, with a candidate rejected because the product had its own program (message:a05a80e1-e9fd-4ca2-973e-cf25c69fb2be), one excluded by a prerequisite grant rule after runtime proof (message:6ff81ef2-0558-41ef-9414-b6ae2f7aa24f), and one packaged before its asset proved to pay nothing on the live channel (message:58c2b45b-f07c-4ad2-92ca-d6d7a761220d, assistant-msg-b806a2f2-ef1e-6c10-247b-da6277be798b). The merged skill adds the whole package credential sweep, parseable sanitization, manifest recomputation, paired captures, asset level eligibility recheck before packaging, and submitting identity and filename readback, without touching bounty_program_prepass inside its own measurement window.
+  review_after: 2027-01-11T07:48:45.726924+00:00
+  reviewed_at: 2026-12-12T07:48:45.726924+00:00
+  run_id: sirun_e27f873df3624aaca83aa26e97c4c8b4

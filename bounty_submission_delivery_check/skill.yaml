@@ -1,0 +1,21 @@
+name: bounty_submission_delivery_check
+title: Verify a Bounty Submission Delivery
+description: Verify a bug bounty submission actually reached its recipient with its evidence attached before reporting it sent.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - message:44757605-eb4c-4a0e-91a7-919ed662d1d7
+  - message:e54919e3-436c-4c47-8319-e125976c1f3b
+  - message:c2bd9f56-89c9-4194-9eac-78c694416f68
+  measurement:
+    proxy_metric_id: verify_before_reporting_rate
+    success_criterion: In the 30 day window, every review or filing package records a whole package credential sweep, paired captures, manifest verification and a submitting identity and filename readback before it leaves the workspace, no package contains a full credential value, no submission needs a post send identity or filename correction, and no candidate is packaged as a paid filing when dated asset level scope, a closed channel, an own program route or a prerequisite exclusion already made it disclosure only.
+    window_days: 30
+  rationale: Retirement of a skill superseded by the merged verify_before_reporting skill in the same consolidation batch. Its approval, complete package, recipient, deliverable and form debugging rules are preserved in the merged document, which adds the credential sweep and identity readback that the 12 Dec failures in message:44757605-eb4c-4a0e-91a7-919ed662d1d7, message:e54919e3-436c-4c47-8319-e125976c1f3b and message:c2bd9f56-89c9-4194-9eac-78c694416f68 showed were missing.
+  needs_review: false
+  review_after: 2027-01-11T07:48:45.726924+00:00
+  reviewed_at: 2026-12-12T07:48:45.726924+00:00
+  run_id: sirun_e27f873df3624aaca83aa26e97c4c8b4
