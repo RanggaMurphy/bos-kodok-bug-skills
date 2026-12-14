@@ -1,3 +1,8 @@
+---
+name: token-lifecycle-revocation-hunter
+description: 'Hunt token lifecycle and revocation flaws: share links, OAuth codes, sessions, and access surviving removal or reset.'
+---
+
 # Token Lifecycle & Revocation Hunter
 
 Provenance: house-written 11 Dec 2026 from public disclosed reports

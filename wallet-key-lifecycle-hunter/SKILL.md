@@ -1,3 +1,8 @@
+---
+name: wallet-key-lifecycle-hunter
+description: 'Hunt wallet key-lifecycle flaws: entropy, weak RNG, generation, storage, backup, and recovery.'
+---
+
 # Wallet Key Lifecycle Hunter
 
 Provenance: house-written 11 Dec 2026 from public concepts (Milk Sad

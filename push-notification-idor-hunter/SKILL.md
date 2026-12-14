@@ -1,3 +1,8 @@
+---
+name: push-notification-idor-hunter
+description: 'Hunt push-notification registration IDOR: unauthenticated device-token registration and cross-account notification abuse.'
+---
+
 # Push Notification Registration IDOR Hunter
 
 Provenance: house-written 11 Dec 2026 from the concept of a public

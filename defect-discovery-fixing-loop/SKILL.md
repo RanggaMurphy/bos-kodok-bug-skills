@@ -1,4 +1,5 @@
 ---
+name: defect-discovery-fixing-loop
 description: "The four-phase latent-defect procedure for existing codebases, as ONE skill: Phase 1 derivation (behavior tracing, mechanical population enumeration, defect-class matrix, independent parallel passes with skeptical re-review, dynamic verification, invariant enumeration, candidate gating, evidence-linked handoff), then Phases 2-4 (preparation with a frozen pass definition and no home-made gates, fixing with phase separation, final check by frame census and differential equivalence). Targets general defect classes (state transitions, races, persistence, numerics, unbounded growth, idempotency), separate from CWE security auditing. Use when asked for a code audit, full audit, latent-defect check, or a defect fix program. Runs alongside the security bug-hunting arsenal in SKILL-ROUTING.md: security lanes hunt vulnerabilities, this loop hunts correctness defects in the same code."
 ---
 

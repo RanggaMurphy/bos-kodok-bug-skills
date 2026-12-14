@@ -1,3 +1,8 @@
+---
+name: browser-ipc-four-trace
+description: 'Audit browser and IPC message-passing trust boundaries with a four-trace method for actor, channel, payload, and privilege.'
+---
+
 # Browser / IPC Four-Trace — Trust-Boundary Auditing for Message-Passing Systems
 
 Codified 2026-11-17 from the Mozilla JSActor audit work (L2T1/L2T2

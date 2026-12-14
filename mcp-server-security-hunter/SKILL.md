@@ -1,3 +1,8 @@
+---
+name: mcp-server-security-hunter
+description: 'Hunt MCP server security flaws: tool authorization, prompt injection via tools, transport, and credential handling.'
+---
+
 # MCP Server Security Hunter
 
 Provenance: house-written 11 Dec 2026 after quarantine vetting of public

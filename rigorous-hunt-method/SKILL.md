@@ -1,3 +1,8 @@
+---
+name: rigorous-hunt-method
+description: 'Evidence-driven bug bounty operating method: baselines, one-variable experiments, paired controls, proof tiers, and stop rules.'
+---
+
 # Rigorous Hunt Method — Evidence-Driven Bug Bounty Operating System
 
 Distilled 2026-11-16 from a full day of guided hunting (NiceHash gate

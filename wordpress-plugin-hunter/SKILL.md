@@ -1,3 +1,8 @@
+---
+name: wordpress-plugin-hunter
+description: 'Hunt WordPress plugin and theme vulnerabilities: authz, upload, AJAX/REST, and Patchstack/Wordfence eligibility.'
+---
+
 # WordPress Plugin/Theme Hunter
 
 Provenance: house-written 11 Dec 2026 from public ecosystem sources

@@ -1,3 +1,8 @@
+---
+name: email-identity-normalization-hunter
+description: 'Hunt email identity normalization flaws: unicode/homoglyph collisions, magic-link and account-linking bypasses.'
+---
+
 # Email Identity & Normalization Hunter
 
 Provenance: house-written 11 Dec 2026 from public disclosed research on

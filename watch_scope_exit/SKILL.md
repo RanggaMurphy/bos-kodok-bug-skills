@@ -1,3 +1,8 @@
+---
+name: watch_scope_exit
+description: 'Recognize and handle scope exits: transfers out of agent control, out-of-scope assets, and stop/park decisions.'
+---
+
 # Watch Scope Exit
 
 ## Recognize a scope exit

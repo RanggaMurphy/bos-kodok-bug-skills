@@ -1,4 +1,5 @@
 ---
+name: audit-full-pass
 description: Full pre-audit pass on this repo's own smart contracts. Runs the slither static pass first, then the multi-agent adversarial review with the slither triage as recon, and merges both into one ranked report. Use before a mainnet deploy or a professional audit handoff.
 ---
 

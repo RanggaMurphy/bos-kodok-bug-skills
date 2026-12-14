@@ -1,4 +1,5 @@
 ---
+name: audit-slither-triage
 description: Run slither static analysis on this repo's own Solidity contracts and triage every finding as real, false positive, or cosmetic. Use for a static security pass before any deploy or PR merge.
 ---
 

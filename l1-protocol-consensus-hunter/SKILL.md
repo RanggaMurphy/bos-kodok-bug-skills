@@ -1,3 +1,8 @@
+---
+name: l1-protocol-consensus-hunter
+description: 'Hunt L1 protocol and consensus flaws: determinism, validator, finality, and state-transition security.'
+---
+
 # L1 Protocol / Consensus Hunter
 
 Provenance: house-written 11 Dec 2026 from public L1 security

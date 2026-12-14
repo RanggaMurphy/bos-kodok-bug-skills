@@ -1,3 +1,8 @@
+---
+name: bounty_program_prepass
+description: 'Prepass a bug bounty program before hunting: scope, eligibility, payout, kill patterns, and go/hold/close gates.'
+---
+
 # Check a Bug Bounty Program Before Hunting
 
 Gate checklist, deepened in Round 4 (2026-11-14) with a kill-pattern corpus built from our own case history (Patchstack, huntr, Safe, YouTube Studio, GTM, Google Groups, Immunefi, Telegram — cited inline). Thin by design: this file screens; it does not hunt.

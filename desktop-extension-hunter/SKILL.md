@@ -1,3 +1,8 @@
+---
+name: desktop-extension-hunter
+description: 'Hunt desktop and browser-extension flaws in Electron, Tauri, and MV2/MV3 extensions: IPC, permissions, and update trust.'
+---
+
 # Desktop & Browser-Extension Hunter — Electron, Tauri, MV2/MV3
 
 Provenance: house-written 11 Dec 2026 after quarantine vetting of public

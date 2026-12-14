@@ -1,3 +1,8 @@
+---
+name: ssrf-render-hunt
+description: 'Hunt SSRF in server-side rendering surfaces, scope-first, with canary and internal-reachability controls.'
+---
+
 # Hunt SSRF in server-side rendering
 
 ## Confirm scope first

@@ -1,3 +1,8 @@
+---
+name: authorization-identity-hunter
+description: 'Hunt authorization and identity-boundary flaws: BOLA/IDOR, BFLA, tenant isolation, and claimed vs trusted identity.'
+---
+
 # Authorization & Identity Hunting — BOLA, BFLA, Tenant Isolation, Claimed vs Trusted Identity
 
 The codified playbook for authorization and identity-boundary hunts:

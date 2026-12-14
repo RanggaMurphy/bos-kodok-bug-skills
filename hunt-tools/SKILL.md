@@ -1,3 +1,8 @@
+---
+name: hunt-tools
+description: 'Installed hunt toolchain reference: binary arsenal, provenance, versions, and which tool to use per hunt lane.'
+---
+
 # Hunt Tools — installed binary arsenal
 
 Installed 6 Dec 2026 on the owner's order, from the quarantined YesWeHack

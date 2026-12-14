@@ -1,3 +1,8 @@
+---
+name: baas-rls-hunter
+description: 'Hunt BaaS row-level-security and rules flaws in Supabase, Firebase, PostgREST, and Hasura backends.'
+---
+
 # BaaS / RLS Hunter — Supabase, Firebase, PostgREST, Hasura
 
 Provenance: house-written 11 Dec 2026 after quarantine vetting of public

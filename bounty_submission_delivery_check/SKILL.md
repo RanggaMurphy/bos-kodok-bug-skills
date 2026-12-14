@@ -1,3 +1,8 @@
+---
+name: bounty_submission_delivery_check
+description: 'Verify a bounty submission delivery: explicit approval for the specific send, complete evidence package, recipient, and receipt checks.'
+---
+
 # Verify a Bounty Submission Delivery
 
 ## Get approval for this specific send

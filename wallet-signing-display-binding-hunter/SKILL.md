@@ -1,3 +1,8 @@
+---
+name: wallet-signing-display-binding-hunter
+description: 'Hunt wallet signing display-binding flaws: what the user sees vs what actually gets signed, parser differentials.'
+---
+
 # Wallet Signing / Display-Binding Hunter
 
 Provenance: house-written 11 Dec 2026 from public disclosed concepts

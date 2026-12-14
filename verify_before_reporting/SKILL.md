@@ -1,3 +1,8 @@
+---
+name: verify_before_reporting
+description: 'Verify the authoritative final state and effective result before reporting, recommending, or filing anything.'
+---
+
 # Verify Before Reporting, Recommending or Filing
 
 ## Open the authoritative final state

@@ -1,4 +1,5 @@
 ---
+name: audit-adversarial-review
 description: Multi-agent adversarial security review of this repo's own smart contracts. Fans out specialist sub-agents by threat dimension, adversarially verifies every finding, reports ranked. Use for the logic and economic lens static analysis misses.
 ---
 

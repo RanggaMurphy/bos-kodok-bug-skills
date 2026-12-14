@@ -1,3 +1,8 @@
+---
+name: sast-variant-hunter
+description: 'SAST and variant hunting with Semgrep/CodeQL: custom rules, patch-bypass and sibling-variant analysis.'
+---
+
 # SAST & Variant Hunter — Semgrep/CodeQL, Patch Bypass
 
 Provenance: house-written 11 Dec 2026 from public SAST-workflow articles;

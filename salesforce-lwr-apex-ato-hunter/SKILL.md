@@ -1,3 +1,8 @@
+---
+name: salesforce-lwr-apex-ato-hunter
+description: 'Hunt Salesforce LWR and custom Apex account-takeover flaws in Experience Cloud communities.'
+---
+
 # Salesforce LWR Apex ATO Hunter
 
 Provenance: house-written 11 Dec 2026 from the concept of a public

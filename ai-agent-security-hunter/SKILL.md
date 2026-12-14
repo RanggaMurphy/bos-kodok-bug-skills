@@ -1,3 +1,8 @@
+---
+name: ai-agent-security-hunter
+description: 'Hunt security flaws in LLM apps and AI agents as trust-boundary systems: prompt/tool injection, agent authorization, data exfiltration, and unsafe tool use.'
+---
+
 # AI & Agent Security Hunting — LLM Apps and Agents as Trust-Boundary Systems
 
 Authored in-house 2026-11-17 to close a named gap in the arsenal: until
